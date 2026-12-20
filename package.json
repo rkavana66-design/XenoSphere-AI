@@ -1,0 +1,12 @@
+{
+  "name": "xenobiome-3d",
+  "version": "1.0.0",
+  "description": "Procedural alien biosphere and xenobiology generator (Three.js, no build step)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve .",
+    "check": "node --check js/utils.js && node --check js/config.js && node --check js/palettes.js && node --check js/flora.js && node --check js/terrain.js && node --check js/scene.js && node --check js/atmosphere.js && node --check js/report.js && node --check js/ui.js && node --check js/main.js"
+  },
+  "license": "UNLICENSED"
+}
